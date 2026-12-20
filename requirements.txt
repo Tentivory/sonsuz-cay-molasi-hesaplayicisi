@@ -1,0 +1,5 @@
+# Bu programın tek bağımlılığı çaydır.
+# Python 3.x yeterlidir.
+# pip install cay  # (var olmayan paket, denemeyin)
+
+# Gerçek bağımlılık: sabır ve çay bardağı
